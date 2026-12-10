@@ -32,14 +32,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0172-factorial-trailing-zeroes](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0326-power-of-three](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0342-power-of-four) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Bit Manipulation
 |  |
 | ------- |
+| [0342-power-of-four](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0342-power-of-four) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Recursion
 |  |
 | ------- |
 | [0326-power-of-three](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0342-power-of-four) |
 <!---LeetCode Topics End-->
