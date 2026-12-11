@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0342-power-of-four](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0342-power-of-four) |
+| [0476-number-complement](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0476-number-complement) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Recursion
 |  |
