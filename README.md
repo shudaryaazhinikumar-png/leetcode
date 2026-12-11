@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0088-merge-sorted-array) |
+| [0633-sum-of-square-numbers](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0633-sum-of-square-numbers) |
 ## Sorting
 |  |
 | ------- |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0035-search-insert-position) |
+| [0633-sum-of-square-numbers](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0633-sum-of-square-numbers) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -33,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0172-factorial-trailing-zeroes](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0326-power-of-three](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0342-power-of-four) |
+| [0633-sum-of-square-numbers](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0633-sum-of-square-numbers) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/2520-count-the-digits-that-divide-a-number) |
