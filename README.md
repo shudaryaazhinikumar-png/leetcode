@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0343-integer-break](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0343-integer-break) |
 | [0458-poor-pigs](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0458-poor-pigs) |
 | [0633-sum-of-square-numbers](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0633-sum-of-square-numbers) |
+| [0728-self-dividing-numbers](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0728-self-dividing-numbers) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
