@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0343-integer-break](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0343-integer-break) |
+| [0458-poor-pigs](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0458-poor-pigs) |
 ## Math
 |  |
 | ------- |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0342-power-of-four) |
 | [0343-integer-break](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0343-integer-break) |
+| [0458-poor-pigs](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0458-poor-pigs) |
 | [0633-sum-of-square-numbers](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0633-sum-of-square-numbers) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -59,4 +61,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
+## Combinatorics
+|  |
+| ------- |
+| [0458-poor-pigs](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0458-poor-pigs) |
 <!---LeetCode Topics End-->
