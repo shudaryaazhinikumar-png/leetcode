@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0058-length-of-last-word) |
+| [1945-sum-of-digits-of-string-after-convert](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/1945-sum-of-digits-of-string-after-convert) |
 ## Array
 |  |
 | ------- |
@@ -66,4 +67,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0458-poor-pigs](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0458-poor-pigs) |
+## Simulation
+|  |
+| ------- |
+| [1945-sum-of-digits-of-string-after-convert](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/1945-sum-of-digits-of-string-after-convert) |
 <!---LeetCode Topics End-->
