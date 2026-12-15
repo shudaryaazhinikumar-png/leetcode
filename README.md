@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0035-search-insert-position) |
 | [0088-merge-sorted-array](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Two Pointers
 |  |
 | ------- |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0728-self-dividing-numbers](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0728-self-dividing-numbers) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## Bit Manipulation
