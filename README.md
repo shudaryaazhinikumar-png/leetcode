@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0035-search-insert-position) |
 | [0088-merge-sorted-array](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0628-maximum-product-of-three-numbers](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Two Pointers
 |  |
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0088-merge-sorted-array) |
+| [0628-maximum-product-of-three-numbers](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 ## Binary Search
 |  |
 | ------- |
@@ -41,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0342-power-of-four) |
 | [0343-integer-break](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0343-integer-break) |
 | [0458-poor-pigs](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0458-poor-pigs) |
+| [0628-maximum-product-of-three-numbers](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0633-sum-of-square-numbers](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0633-sum-of-square-numbers) |
 | [0728-self-dividing-numbers](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0728-self-dividing-numbers) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
