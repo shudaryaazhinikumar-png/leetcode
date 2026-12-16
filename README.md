@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2427-number-of-common-factors](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/2427-number-of-common-factors) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [2652-sum-multiples](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/2652-sum-multiples) |
 ## Bit Manipulation
 |  |
 | ------- |
