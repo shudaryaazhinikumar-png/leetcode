@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0169-majority-element) |
+| [0228-summary-ranges](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0228-summary-ranges) |
 | [0506-relative-ranks](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0506-relative-ranks) |
 | [0628-maximum-product-of-three-numbers](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
