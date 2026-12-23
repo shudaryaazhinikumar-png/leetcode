@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0455-assign-cookies](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0485-max-consecutive-ones) |
+| [0486-predict-the-winner](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0486-predict-the-winner) |
 | [0506-relative-ranks](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0506-relative-ranks) |
 | [0628-maximum-product-of-three-numbers](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0343-integer-break](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0343-integer-break) |
 | [0458-poor-pigs](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0458-poor-pigs) |
+| [0486-predict-the-winner](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0486-predict-the-winner) |
 ## Math
 |  |
 | ------- |
@@ -53,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0342-power-of-four) |
 | [0343-integer-break](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0343-integer-break) |
 | [0458-poor-pigs](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0458-poor-pigs) |
+| [0486-predict-the-winner](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0633-sum-of-square-numbers](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0633-sum-of-square-numbers) |
 | [0728-self-dividing-numbers](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0728-self-dividing-numbers) |
@@ -78,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0326-power-of-three](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0342-power-of-four) |
+| [0486-predict-the-winner](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0486-predict-the-winner) |
 ## Primality Test
 |  |
 | ------- |
@@ -135,4 +139,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0455-assign-cookies) |
+## Minimax
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0486-predict-the-winner) |
+## Game Theory
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0486-predict-the-winner) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/shudaryaazhinikumar-png/leetcode/tree/master/0486-predict-the-winner) |
 <!---LeetCode Topics End-->
